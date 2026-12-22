@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Compiled files
+dist/
+.next/
+out/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS files
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# TypeScript cache
+*.tsbuildinfo

@@ -1,0 +1,26 @@
+{
+  "name": "typescript-for-nextjs-beginners",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Beginner TypeScript lessons in Sinhala for Next.js development",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/practicals/phase-01/lesson-01-student-profile/solution.js",
+    "lesson:01": "npm run build && node dist/practicals/phase-01/lesson-01-student-profile/solution.js",
+    "lesson:02": "npm run build && node dist/practicals/phase-01/lesson-02-food-ordering/solution.js",
+    "lesson:03": "npm run build && node dist/practicals/phase-01/lesson-03-hotel-booking/solution.js",
+    "lesson:04": "npm run build && node dist/practicals/phase-01/lesson-04-course-management/solution.js",
+    "lesson:05": "npm run build && node dist/practicals/phase-01/lesson-05-event-ticket-booking/solution.js",
+    "lesson:06": "npm run build && node dist/practicals/phase-01/lesson-06-shopping-cart/solution.js",
+    "lesson:07": "npm run build && node dist/practicals/phase-01/lesson-07-hotel-management/solution.js"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "^22.0.0"
+  }
+}

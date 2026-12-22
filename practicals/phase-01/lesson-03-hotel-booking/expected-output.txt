@@ -1,0 +1,5 @@
+Room: Deluxe Room
+Price per night: 8500
+Nights: 3
+Breakfast included: true
+Total price: 25500

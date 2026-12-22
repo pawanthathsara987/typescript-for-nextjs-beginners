@@ -1,0 +1,27 @@
+const courseId: number = 101;
+const courseName: string = "Next.js Fundamentals";
+const instructorName: string = "Kasun Perera";
+const coursePrice: number = 12000;
+const discountPercentage: number = 25;
+const totalLessons: number = 24;
+let isEnrollmentOpen: boolean = true;
+const hasCertificate: boolean = true;
+const courseImage: string | null = null;
+const discountAmount: number = coursePrice * discountPercentage / 100;
+const finalPrice: number = coursePrice - discountAmount;
+console.log("Course ID:", courseId);
+console.log("Course:", courseName);
+console.log("Instructor:", instructorName);
+console.log("Original price:", coursePrice);
+console.log("Discount:", discountPercentage);
+console.log("Discount amount:", discountAmount);
+console.log("Final price:", finalPrice);
+console.log("Lessons:", totalLessons);
+console.log("Enrollment open:", isEnrollmentOpen);
+console.log("Certificate:", hasCertificate);
+console.log("Image:", courseImage);
+isEnrollmentOpen = false;
+console.log("Updated enrollment:", isEnrollmentOpen);
+console.log(`${courseName} is taught by ${instructorName}.`);
+
+export {};

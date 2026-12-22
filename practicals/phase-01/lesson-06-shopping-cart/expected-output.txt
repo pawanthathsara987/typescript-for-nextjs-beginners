@@ -1,0 +1,7 @@
+Products: Laptop, Mouse, Keyboard
+After push: Laptop, Mouse, Keyboard, Monitor
+After pop: Laptop, Mouse, Keyboard
+Discounted prices: 135000, 3150, 7650
+Prices above 5000: 150000, 8500
+Student ID: 101
+Student Name: Learner A

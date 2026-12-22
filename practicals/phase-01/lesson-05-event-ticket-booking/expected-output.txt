@@ -1,0 +1,8 @@
+Event: Tech Conference 2027
+Customer: Learner A
+Ticket price: 2500
+Quantity: 4
+Discount: 10
+Booking open: true
+Reference: BK001
+Final price: 9000

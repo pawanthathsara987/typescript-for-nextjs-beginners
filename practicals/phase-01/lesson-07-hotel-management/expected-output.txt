@@ -1,0 +1,8 @@
+Room: Deluxe Room
+Price per night: 8500
+Available: true
+Guest ID: 501
+Guest: Guest A
+Email: guest@example.com
+City: Matara
+Country: Sri Lanka

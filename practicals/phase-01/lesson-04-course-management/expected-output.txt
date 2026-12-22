@@ -1,0 +1,13 @@
+Course ID: 101
+Course: Next.js Fundamentals
+Instructor: Kasun Perera
+Original price: 12000
+Discount: 25
+Discount amount: 3000
+Final price: 9000
+Lessons: 24
+Enrollment open: true
+Certificate: true
+Image: null
+Updated enrollment: false
+Next.js Fundamentals is taught by Kasun Perera.
