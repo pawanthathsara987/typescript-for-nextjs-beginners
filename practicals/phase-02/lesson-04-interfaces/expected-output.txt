@@ -1,0 +1,4 @@
+Employee: Pawan
+Phone: Not provided
+Department: IT
+Manager total salary: Rs. 175000

@@ -1,0 +1,21 @@
+User ID: 1
+Name: Pawan
+Email: pawan@example.com
+Permissions: read, write
+Status: Active
+Role: Admin
+-------------------------
+User ID: 2
+Name: Kamal
+Email: kamal@example.com
+Shipping Address: 123 Main St, Colombo
+Status: Active
+Role: Customer
+-------------------------
+User ID: 3
+Name: Nimal
+Email: nimal@example.com
+Permissions: read
+Status: Suspended
+Role: Admin
+-------------------------

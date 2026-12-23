@@ -1,0 +1,4 @@
+Food: Chicken Fried Rice
+Subtotal: Rs. 2550
+Discount: Rs. 255
+Final total: Rs. 2495

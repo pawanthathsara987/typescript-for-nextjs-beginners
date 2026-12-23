@@ -1,0 +1,10 @@
+Customer: Pawan
+Room: Deluxe
+Nights: 3
+Final cost: Rs. 21600
+Special request: None
+Customer: Kamal
+Room: Standard
+Nights: 1
+Final cost: Rs. 5000
+Special request: None

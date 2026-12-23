@@ -1,0 +1,3 @@
+BK-001: Rs. 25500 – Booking confirmed
+BK-002: Rs. 10000 – Waiting for confirmation
+BK-003: Rs. 48000 – Customer checked in
