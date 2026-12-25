@@ -1,0 +1,14 @@
+Asserted product: Laptop 150000
+Validated product: Laptop
+Invalid product accepted: false
+Converted price: 250000 number
+Invalid conversion: true
+String: LAPTOP
+Number: 1000
+Boolean: true
+Unsupported data
+Unsupported data
+Product not found
+Payment is pending.
+Payment was successful.
+Payment failed.

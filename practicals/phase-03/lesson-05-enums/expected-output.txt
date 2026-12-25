@@ -1,0 +1,21 @@
+Order ID: 101
+Customer Name: John Doe
+Total: 250.75
+Priority: High
+Status: PROCESSING
+Payment Method: CARD
+Status message: Processing
+Order ID: 102
+Customer Name: Jane Smith
+Total: 150.50
+Priority: Medium
+Status: SHIPPED
+Payment Method: BANK_TRANSFER
+Status message: Shipped
+Order ID: 103
+Customer Name: David
+Total: 3500.00
+Priority: Low
+Status: PENDING
+Payment Method: CASH_ON_DELIVERY
+Status message: Pending

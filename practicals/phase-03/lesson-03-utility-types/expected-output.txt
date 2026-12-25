@@ -1,0 +1,8 @@
+Update price: 125000
+Complete user: Pawan pawan@example.com 0770000000
+Summary: 1 Laptop 150000
+Create: Keyboard 8500
+Readonly: Laptop
+Electronics: 25
+Clothing: 40
+Food: 15

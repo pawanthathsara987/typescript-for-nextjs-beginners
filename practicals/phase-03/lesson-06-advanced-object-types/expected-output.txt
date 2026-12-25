@@ -1,0 +1,11 @@
+Product keys: id name
+Config keys: appName version maxProducts darkMode
+Config: Product Manager 1.0.0 100 true
+Product values: Laptop 150000 true
+Value union: Keyboard 8500 false
+Flags: {"id":true,"name":true,"price":false,"category":true,"inStock":false}
+Partial customer: Pawan
+Required customer: pawan@example.com 0770000000
+Readonly customer: Pawan
+Name error: Product name is required
+Price error: Invalid product price

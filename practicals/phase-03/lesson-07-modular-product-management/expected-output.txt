@@ -1,0 +1,21 @@
+Product Manager v1.0.0
+Currency: LKR
+Discount: 10%
+All products:
+Laptop: LKR 1000
+Book: LKR 20
+Smartphone: LKR 500
+Lookup ID 2:
+Book: LKR 20
+Lookup ID 99: Product not found
+Lookup success: false
+Available products:
+Laptop: LKR 1000
+Smartphone: LKR 500
+Response success: true
+Response message: Products fetched successfully
+Product count: 3
+Subtotal: 2000
+Unit discount: 100
+Final unit price: 900
+Total payable: 1800

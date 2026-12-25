@@ -1,0 +1,8 @@
+ID: 1, Name: Laptop
+ID: 2, Name: Pawan
+Laptop
+150000
+pawan@example.com
+Default response: Data loaded
+Number response: 200
+Product response: Laptop

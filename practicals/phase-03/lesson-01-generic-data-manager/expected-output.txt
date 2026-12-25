@@ -1,0 +1,5 @@
+First product: Laptop
+First customer: John Doe
+Empty list: No items
+Products loaded: 2
+Customers loaded: 2
