@@ -1,0 +1,2 @@
+Quantity starts at 1. Increase adds one. Decrease cannot go below 1. Reset returns to 1.
+Timer increments every second while mounted and stops when unmounted.

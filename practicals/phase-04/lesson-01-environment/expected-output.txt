@@ -1,0 +1,3 @@
+- Vite development server starts and prints a local URL.
+- Browser displays the default React + Vite starter page.
+- `npm run build` completes and creates `dist/`.

@@ -1,0 +1,6 @@
+After submitting:
+Student Registration Successful!
+Name: Pawan
+Email: pawan@example.com
+Age: 23
+Course: ICT

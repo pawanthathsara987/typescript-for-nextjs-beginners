@@ -1,0 +1,3 @@
+With internet access: loading message appears briefly, then products from DummyJSON.
+Search filters product titles. On network/API failure an error message is displayed.
+Live API output can change over time.

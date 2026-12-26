@@ -1,0 +1,4 @@
+All products: Laptop, Keyboard, Mouse, Monitor, Headphones.
+Available products: 3 (Laptop, Keyboard, Monitor).
+Product with ID 3: Mouse.
+Search and Available only checkbox update the rendered list.

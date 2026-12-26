@@ -1,0 +1,8 @@
+Initial:
+Laptop 1 × 150000 = 150000
+Keyboard 2 × 8500 = 17000
+Mouse 1 × 3500 = 3500
+Total = LKR 170,500
+
+Increase Keyboard once: Keyboard quantity 3; total = LKR 179,000.
+Decrease Laptop once: blocked because minimum quantity is 1.
