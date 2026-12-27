@@ -5,6 +5,7 @@
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![Progress](https://img.shields.io/badge/Course-Completed-brightgreen)
 ![Lessons](https://img.shields.io/badge/Lessons-38-blue)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 A beginner-friendly, practical learning repository
 designed to teach TypeScript, React, and Next.js
@@ -400,8 +401,11 @@ a Pull Request.
 
 ## 📜 License
 
-A repository license will be added during
-repository finalization.
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2026 Pawan Thathsara.
 
 ---
 
