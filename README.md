@@ -213,6 +213,10 @@ typescript-for-nextjs-beginners/
 ├── package.json
 ├── package-lock.json
 ├── tsconfig.json
+├── tsconfig.json
+├── tsconfig.phase02.json
+├── tsconfig.phase03.json
+├── tsconfig.phase04.json
 └── README.md
 ```
 
@@ -270,20 +274,62 @@ code .
 
 ---
 
-## 🧪 TypeScript Verification
+## 🧪 Course Verification
 
-Run the existing root TypeScript checks:
+Install the root dependencies:
 
 ```bash
-npm run check
+npm ci
+```
+
+Install the Next.js reference application dependencies:
+
+```bash
+npm ci --prefix practicals/phase-05/reference-app
+```
+
+### Individual Phase Verification
+
+| Command | Description |
+|---|---|
+| `npm run check:phase01` | Phase 01 TypeScript checks |
+| `npm run check:phase02` | Phase 02 solution type checks |
+| `npm run check:phase03` | Phase 03 solution type checks |
+| `npm run check:phase04` | Phase 04 React solution type checks |
+| `npm run check:phase05` | Phase 05 Next.js verification suite |
+
+### Verify All Phases
+
+```bash
+npm run check:all
+```
+
+This command executes the verification commands
+for all five learning phases sequentially.
+
+Verification stops if any phase fails.
+
+### Build Phase 01
+
+```bash
 npm run build
 ```
 
-The current root configuration covers Phase 01.
+The root build command compiles Phase 01
+TypeScript files into the dist directory.
 
-For the remaining phases, follow the instructions
-provided in their respective practical guides.
+### Verification Scope
 
+- Phase 01 uses the original TypeScript configuration.
+- Phase 02 and Phase 03 check official solution code.
+- Phase 04 checks React solution code using TypeScript.
+- Phase 05 runs its existing verification suite.
+
+Incomplete starter exercises and personal practice
+files are not required to pass the solution checks.
+
+Type checking does not replace runtime testing,
+browser testing or independent practical exercises.
 ---
 
 ## ▲ Run the Next.js Reference Application

@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Beginner TypeScript lessons in Sinhala for Next.js development",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "engines": {
     "node": ">=22"
   },
@@ -17,10 +17,20 @@
     "lesson:04": "npm run build && node dist/practicals/phase-01/lesson-04-course-management/solution.js",
     "lesson:05": "npm run build && node dist/practicals/phase-01/lesson-05-event-ticket-booking/solution.js",
     "lesson:06": "npm run build && node dist/practicals/phase-01/lesson-06-shopping-cart/solution.js",
-    "lesson:07": "npm run build && node dist/practicals/phase-01/lesson-07-hotel-management/solution.js"
+    "lesson:07": "npm run build && node dist/practicals/phase-01/lesson-07-hotel-management/solution.js",
+    "check:phase01": "tsc -p tsconfig.json --noEmit",
+    "check:phase04": "tsc -p tsconfig.phase04.json",
+    "check:phase05": "npm --prefix practicals/phase-05/reference-app run verify",
+    "check:phase02": "tsc -p tsconfig.phase02.json",
+    "check:phase03": "tsc -p tsconfig.phase03.json",
+    "check:all": "npm run check:phase01 && npm run check:phase02 && npm run check:phase03 && npm run check:phase04 && npm run check:phase05"
   },
   "devDependencies": {
-    "typescript": "5.9.3",
-    "@types/node": "^22.0.0"
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "5.9.3"
   }
 }

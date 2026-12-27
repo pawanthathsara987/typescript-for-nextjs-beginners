@@ -1,0 +1,11 @@
+{
+  "extends": "./practicals/phase-03/tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "moduleDetection": "force"
+  },
+  "include": [
+    "practicals/phase-03/**/solution.ts",
+    "practicals/phase-03/**/solution/**/*.ts"
+  ]
+}
