@@ -56,6 +56,8 @@ The course includes:
 | 04 | React with TypeScript | 8 | Completed |
 | 05 | Next.js Fundamentals | 8 | Completed |
 
+[View the Complete Learning Roadmap](resources/learning-roadmap.md)
+
 ---
 
 ## 📚 Phase 01 – TypeScript Fundamentals
