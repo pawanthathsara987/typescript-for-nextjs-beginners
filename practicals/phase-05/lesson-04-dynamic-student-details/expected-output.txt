@@ -1,0 +1,7 @@
+/students/1 → Student ID: 1, Name: Pawan, Course: ICT
+/students/2 → Student ID: 2, Name: Kamal, Course: Software Engineering
+/students/3 → Student ID: 3, Name: Nimal, Course: Computer Science
+/students/99 → Student Not Found!
+/products/2 → Keyboard, Price: LKR 8,500
+/products/99 → Product Not Found!
+/blog/technology/nextjs-introduction → Category: technology, Slug: nextjs-introduction

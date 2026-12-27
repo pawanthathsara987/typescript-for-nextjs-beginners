@@ -1,0 +1,9 @@
+/
+My Next.js Learning Journey
+About Me
+I am learning Next.js with TypeScript and React.
+My Learning Goals
+- Master Next.js
+- Build Full Stack Applications
+- Learn Backend Development
+- Learn DevOps

@@ -1,0 +1,4 @@
+CLI setup: development server starts and prints the local address.
+Default CLI page appearance depends on the installed Next.js version.
+Reference solution snapshot: Welcome to Next.js / My first Next.js application.
+Production build creates .next/ without TypeScript errors.

@@ -1,0 +1,8 @@
+With the included local fixture API:
+/api-products → Demo Laptop (999), Demo Keyboard (49), Demo Mouse (25).
+/client-products → Loading Products... then the same three products.
+/users → User Management, Emily Johnson, Michael Williams, Sophia Brown.
+/users/1 → Emily Johnson, emily@example.com, Age: 28, Phone: 555-0101.
+/users/999999 or /users/abc → User Not Found!
+When the fixture products endpoint returns 503 → friendly error UI; after restoring success, Try Again retries the server request (Next 16.3+).
+Live DummyJSON values are different and may change. Loading UI can be very brief. Server revalidation is configured for 60 seconds, not a repeating timer.

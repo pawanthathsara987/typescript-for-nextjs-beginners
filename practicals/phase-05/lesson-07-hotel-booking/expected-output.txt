@@ -1,0 +1,8 @@
+/server-demo → Hello from the Server! (server log; exact timing depends on render mode).
+/client-demo → Count starts 0, click Increase → 1.
+/shop → Laptop, quantity 1, total LKR 150,000; increase → 300,000.
+/hotel → Deluxe Room, capacity 2, LKR 12,000 per night.
+Initial nights: 1; total: LKR 12,000.
+Increase once: 2; total: LKR 24,000.
+Decrease once: 1; total: LKR 12,000.
+Decrease at 1: disabled; never goes below 1.

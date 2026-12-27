@@ -1,0 +1,6 @@
+/ → Navbar + Home + Footer (no admin or dashboard sidebar).
+/dashboard → Navbar + Dashboard Sidebar + Dashboard Overview + Footer.
+/dashboard/settings → Same dashboard sidebar, Account Settings.
+/admin → Admin Sidebar, Admin Overview, Total Users: 120, Active Users: 95.
+/admin/users → Admin Sidebar, Users, Pawan/Kamal/Nimal.
+/admin/reports → Admin Sidebar, Reports, Monthly Report, Annual Report.

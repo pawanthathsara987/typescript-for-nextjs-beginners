@@ -1,0 +1,8 @@
+/products → Laptop, Keyboard, Mouse with View Details links.
+/products/2 → Keyboard details.
+/students → Pawan, Kamal, Nimal with View Details links and two navigation buttons.
+Click View Details (Pawan) → /students/1. Students Navbar link remains active.
+Click Back to Students → /students.
+Click Go to Dashboard → /dashboard.
+Demo /login: invalid credentials → error; admin / 1234 → /dashboard.
+No real authentication or access control is implemented.

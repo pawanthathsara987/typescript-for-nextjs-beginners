@@ -1,0 +1,7 @@
+/about → About Me
+/projects → My Projects (4 example projects)
+/contact → Contact Me
+/services → Web Development, Mobile App Development, UI/UX Design, DevOps Consulting
+/dashboard → Total Projects: 5; Completed Projects: 3; Pending Projects: 2
+/dashboard/profile → Profile
+/dashboard/settings → Account Settings; Profile Settings; Notification Settings

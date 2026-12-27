@@ -1,0 +1,45 @@
+Phase 05 verification — 2026-12-27
+Node.js 24.24.0 | Next.js 16.5.3 | React 19.3.1 | TypeScript 5.9.3
+
+PASS: all 8 cumulative lesson solutions with real Next.js and React types (strict).
+PASS: Next.js optimized production build, TypeScript validation, static page generation, and production server startup.
+PASS: all 28 HTTP route/content checks; local deterministic API fixture used.
+NOT RUN: optional Playwright browser interaction tests. The available Chromium wrapper had no executable and the Playwright download could not complete in this environment. Browser scripts are included to run locally on macOS or Linux.
+NOT TESTED: live DummyJSON service, timing of cache revalidation, and production authentication (demo login is navigation only).
+
+PASS lesson-01-environment-setup
+PASS lesson-02-project-structure
+PASS lesson-03-routing-pages
+PASS lesson-04-dynamic-student-details
+PASS lesson-05-admin-layout
+PASS lesson-06-student-navigation
+PASS lesson-07-hotel-booking
+PASS lesson-08-user-management-api
+PASS / (HTTP 200)
+PASS /about (HTTP 200)
+PASS /projects (HTTP 200)
+PASS /contact (HTTP 200)
+PASS /services (HTTP 200)
+PASS /dashboard (HTTP 200)
+PASS /dashboard/profile (HTTP 200)
+PASS /dashboard/settings (HTTP 200)
+PASS /admin (HTTP 200)
+PASS /admin/users (HTTP 200)
+PASS /admin/reports (HTTP 200)
+PASS /products (HTTP 200)
+PASS /products/2 (HTTP 200)
+PASS /products/99 (HTTP 200)
+PASS /blog/technology/nextjs-introduction (HTTP 200)
+PASS /students (HTTP 200)
+PASS /students/2 (HTTP 200)
+PASS /students/99 (HTTP 200)
+PASS /login (HTTP 200)
+PASS /server-demo (HTTP 200)
+PASS /client-demo (HTTP 200)
+PASS /shop (HTTP 200)
+PASS /hotel (HTTP 200)
+PASS /api-products (HTTP 200)
+PASS /client-products (HTTP 200)
+PASS /users (HTTP 200)
+PASS /users/1 (HTTP 200)
+PASS /users/999 (HTTP 200)
